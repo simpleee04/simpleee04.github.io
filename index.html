@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NL LEATHER – Ví da &amp; thắt lưng da bò thật</title>
+  <meta name="description" content="NL LEATHER: ví nam, thắt lưng da bò thật, ví Tài Lộc Phật Di Lặc. Bảo hành đến 24 tháng. Zalo 0348869543.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="assets/img/logo.png">
+</head>
+<body>
+
+<header class="header">
+  <button class="icon-btn" data-open="menu" aria-label="Mở danh mục">
+    <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+  <nav class="nav-left">
+    <a href="#/danh-muc/vi-nam">Ví nam</a>
+    <a href="#/danh-muc/that-lung">Thắt lưng</a>
+    <a href="#/danh-muc/tai-loc">Ví Tài Lộc</a>
+  </nav>
+  <a class="logo" href="#/"><img src="assets/img/logo.png" alt="NL LEATHER"></a>
+  <div class="header-actions">
+    <button class="icon-btn" data-open="search" aria-label="Tìm kiếm">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    </button>
+    <button class="icon-btn" data-open="cart" aria-label="Xem giỏ hàng">
+      <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 10V6a3 3 0 016 0v4"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <img class="footer-logo" src="assets/img/logo-white.png" alt="NL LEATHER">
+      <p>NL LEATHER – chất lượng từng đường may, tinh tế trong từng chi tiết. Ví và thắt lưng da thật dành cho phái mạnh, dùng hằng ngày hay làm quà tặng.</p>
+    </div>
+    <div>
+      <h4>Sản phẩm</h4>
+      <a href="#/danh-muc/vi-ngang">Ví ngang</a>
+      <a href="#/danh-muc/vi-dung">Ví đứng</a>
+      <a href="#/danh-muc/tai-loc">Ví Tài Lộc</a>
+      <a href="#/danh-muc/that-lung">Thắt lưng da</a>
+    </div>
+    <div>
+      <h4>Thông tin chung</h4>
+      <a href="#/gioi-thieu">Giới thiệu</a>
+      <a href="#/chinh-sach">Chính sách bảo hành, đổi trả</a>
+      <a href="#/bao-quan">Hướng dẫn bảo quản đồ da</a>
+    </div>
+    <div>
+      <h4>Kết nối với NL LEATHER</h4>
+      <a href="tel:0348869543">Hotline: 0348 869 543</a>
+      <a href="https://zalo.me/0348869543" target="_blank" rel="noopener">Zalo: 0348 869 543</a>
+      <a href="https://vt.tiktok.com/ZSt22C7Lt/?page=TikTokShop" target="_blank" rel="noopener">TikTok Shop NL LEATHER</a>
+    </div>
+  </div>
+  <div class="copyright">© <span id="year"></span> NL LEATHER</div>
+</footer>
+
+<a class="float-call" href="tel:0348869543">
+  <span class="float-icon"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a12 12 0 005 5L15 13l5 2v4a1.500 1.500 0 01-1.500 1.500C10.500 20 4 13.500 3.500 5.500A1.500 1.500 0 015 4z"/></svg></span>
+  0348869543
+</a>
+<a class="float-zalo" href="https://zalo.me/0348869543" target="_blank" rel="noopener">Zalo</a>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="drawer drawer-left" id="menu" aria-label="Danh mục">
+  <div class="drawer-head"><strong>Danh mục</strong><button class="close" data-close aria-label="Đóng">×</button></div>
+  <nav class="menu-list">
+    <a href="#/">Trang chủ</a>
+    <a href="#/bo-suu-tap">Tất cả sản phẩm</a>
+    <a href="#/danh-muc/vi-nam">Ví nam</a>
+    <a class="sub" href="#/danh-muc/vi-ngang">Ví ngang</a>
+    <a class="sub" href="#/danh-muc/vi-dung">Ví đứng</a>
+    <a class="sub" href="#/danh-muc/tai-loc">Ví Tài Lộc</a>
+    <a href="#/danh-muc/that-lung">Thắt lưng da</a>
+    <a href="#/gioi-thieu">Giới thiệu</a>
+    <a href="#/chinh-sach">Chính sách</a>
+  </nav>
+</aside>
+
+<aside class="drawer drawer-right" id="cart" aria-label="Giỏ hàng">
+  <div class="drawer-head"><strong>Giỏ hàng</strong><button class="close" data-close aria-label="Đóng">×</button></div>
+  <div class="cart-body" id="cartBody"></div>
+</aside>
+
+<div class="search-panel" id="search">
+  <div class="wrap">
+    <div class="search-row">
+      <input id="searchInput" type="search" placeholder="Tìm ví, thắt lưng..." autocomplete="off">
+      <button class="close" data-close aria-label="Đóng">×</button>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
